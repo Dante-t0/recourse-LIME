@@ -1,0 +1,5 @@
+{
+  "mode": "full",
+  "backend": "dice",
+  "note": "Recourse uses DiCE's random sampler (sample size 400, up to 15 returned counterfactuals). The probe query took 0.30s. dice-ml 0.12 does not apply proximity or sparsity weights inside the random method, so the study keeps the returned counterfactual with the lowest 0.5 * MAD cost + 0.5 * sparsity. Post-hoc sparsity search is off so continuous edits stay inside the permitted ranges. The same settings are used for every condition. features_to_vary is the only experimental difference."
+}

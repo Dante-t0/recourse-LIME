@@ -1,0 +1,28 @@
+{
+  "gradient_boosting": {
+    "model": "gradient_boosting",
+    "n": 60,
+    "actionable_weight_share": 0.5073682401184135,
+    "top_feature_actionable": 0.8166666666666667,
+    "mean_best_actionable_rank": 1.25,
+    "actionable_proportion_k1": 0.8166666666666667,
+    "actionable_proportion_k3": 0.6611111111111109,
+    "actionable_proportion_k5": 0.5566666666666666,
+    "no_slack_share_k1": 0.016666666666666666,
+    "no_slack_share_k2": 0.025,
+    "no_slack_share_k3": 0.05
+  },
+  "random_forest": {
+    "model": "random_forest",
+    "n": 51,
+    "actionable_weight_share": 0.5692344688073202,
+    "top_feature_actionable": 0.9411764705882353,
+    "mean_best_actionable_rank": 1.0588235294117647,
+    "actionable_proportion_k1": 0.9411764705882353,
+    "actionable_proportion_k3": 0.7189542483660128,
+    "actionable_proportion_k5": 0.5882352941176471,
+    "no_slack_share_k1": 0.0,
+    "no_slack_share_k2": 0.00980392156862745,
+    "no_slack_share_k3": 0.0130718954248366
+  }
+}

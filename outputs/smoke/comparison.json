@@ -1,0 +1,138 @@
+{
+  "summaries": {
+    "gradient_boosting": [
+      {
+        "condition": "lime_k1",
+        "n": 15,
+        "success_rate": 0.7333333333333333,
+        "median_cost_among_successes": 1.0,
+        "median_sparsity_among_successes": 1.0
+      },
+      {
+        "condition": "lime_k2",
+        "n": 15,
+        "success_rate": 0.9333333333333333,
+        "median_cost_among_successes": 1.5128500890399867,
+        "median_sparsity_among_successes": 1.0
+      },
+      {
+        "condition": "lime_k3",
+        "n": 15,
+        "success_rate": 0.9333333333333333,
+        "median_cost_among_successes": 1.3729682693864336,
+        "median_sparsity_among_successes": 1.0
+      },
+      {
+        "condition": "random_k1",
+        "n": 15,
+        "success_rate": 0.26666666666666666,
+        "median_cost_among_successes": 1.0,
+        "median_sparsity_among_successes": 1.0
+      },
+      {
+        "condition": "random_k2",
+        "n": 15,
+        "success_rate": 0.4666666666666667,
+        "median_cost_among_successes": 0.5,
+        "median_sparsity_among_successes": 1.0
+      },
+      {
+        "condition": "random_k3",
+        "n": 15,
+        "success_rate": 0.7333333333333333,
+        "median_cost_among_successes": 1.0,
+        "median_sparsity_among_successes": 1.0
+      },
+      {
+        "condition": "all_actionable",
+        "n": 15,
+        "success_rate": 1.0,
+        "median_cost_among_successes": 1.0,
+        "median_sparsity_among_successes": 1.0
+      }
+    ],
+    "random_forest": [
+      {
+        "condition": "lime_k1",
+        "n": 15,
+        "success_rate": 0.6666666666666666,
+        "median_cost_among_successes": 1.0,
+        "median_sparsity_among_successes": 1.0
+      },
+      {
+        "condition": "lime_k2",
+        "n": 15,
+        "success_rate": 1.0,
+        "median_cost_among_successes": 1.0,
+        "median_sparsity_among_successes": 1.0
+      },
+      {
+        "condition": "lime_k3",
+        "n": 15,
+        "success_rate": 1.0,
+        "median_cost_among_successes": 1.271879553181156,
+        "median_sparsity_among_successes": 2.0
+      },
+      {
+        "condition": "random_k1",
+        "n": 15,
+        "success_rate": 0.13333333333333333,
+        "median_cost_among_successes": 1.0,
+        "median_sparsity_among_successes": 1.0
+      },
+      {
+        "condition": "random_k2",
+        "n": 15,
+        "success_rate": 0.4666666666666667,
+        "median_cost_among_successes": 1.0,
+        "median_sparsity_among_successes": 1.0
+      },
+      {
+        "condition": "random_k3",
+        "n": 15,
+        "success_rate": 0.6,
+        "median_cost_among_successes": 1.7,
+        "median_sparsity_among_successes": 1.0
+      },
+      {
+        "condition": "all_actionable",
+        "n": 15,
+        "success_rate": 1.0,
+        "median_cost_among_successes": 1.3333333333333333,
+        "median_sparsity_among_successes": 1.0
+      }
+    ]
+  },
+  "contrasts": {
+    "gradient_boosting": {
+      "k": 3,
+      "success": {
+        "estimate": 0.20000000000000007,
+        "ci_low": -0.06666666666666676,
+        "ci_high": 0.4666666666666667,
+        "n": 15
+      },
+      "cost_on_joint_success": {
+        "estimate": -1.1865104419621177,
+        "ci_low": -3.23580609519184,
+        "ci_high": 0.3813380484053748,
+        "n": 10
+      }
+    },
+    "random_forest": {
+      "k": 3,
+      "success": {
+        "estimate": 0.4,
+        "ci_low": 0.1333333333333333,
+        "ci_high": 0.6666666666666667,
+        "n": 15
+      },
+      "cost_on_joint_success": {
+        "estimate": -0.36823970643786086,
+        "ci_low": -0.8667839026496139,
+        "ci_high": 0.13213055150828312,
+        "n": 9
+      }
+    }
+  }
+}

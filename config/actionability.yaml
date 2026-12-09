@@ -1,0 +1,42 @@
+# Frozen before the full run. Protected attributes stay immutable.
+# Category strings match OpenML credit-g.
+
+immutable:
+  - age
+  - personal_status
+  - foreign_worker
+  - credit_history
+  - purpose
+  - other_parties
+  - other_payment_plans
+  - existing_credits
+  - num_dependents
+  - job
+  - property_magnitude
+  - residence_since
+
+ordered_increase:
+  checking_status:
+    ladder: ["<0", "0<=X<200", ">=200"]
+    off_ladder: ["no checking"]
+  savings_status:
+    ladder: ["<100", "100<=X<500", "500<=X<1000", ">=1000"]
+    off_ladder: ["no known savings"]
+  employment:
+    ladder: ["unemployed", "<1", "1<=X<4", "4<=X<7", ">=7"]
+    off_ladder: []
+
+decrease_numeric:
+  - duration
+  - credit_amount
+  - installment_commitment
+
+directional_categorical:
+  own_telephone:
+    only_from: "none"
+    only_to: "yes"
+    levels: ["none", "yes"]
+
+unordered_categorical:
+  housing:
+    levels: ["for free", "own", "rent"]

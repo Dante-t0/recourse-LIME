@@ -1,0 +1,16 @@
+{
+  "gradient_boosting": {
+    "accuracy": 0.7666666666666667,
+    "roc_auc_good": 0.8115343915343917,
+    "n_test": 300,
+    "n_predicted_bad": 60,
+    "predicted_bad_rate": 0.2
+  },
+  "random_forest": {
+    "accuracy": 0.7566666666666667,
+    "roc_auc_good": 0.8142328042328043,
+    "n_test": 300,
+    "n_predicted_bad": 51,
+    "predicted_bad_rate": 0.17
+  }
+}
