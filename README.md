@@ -6,7 +6,6 @@ The data are the UCI German Credit table (`credit-g` on OpenML). The classifiers
 
 The pre-specified comparison is the success-rate difference at three actionable features. Cost is compared only for applicants both searches can flip. A prediction flip inside the mask is not real-world causal recourse, and a miss means only that this search budget failed.
 
-Kommiya Mothilal, Mahajan, Tan, and Sharma (AIES 2021) showed that unrestricted top-k LIME features often fail to flip German Credit predictions. This comparison adds the actionability filter, the matched random baseline, and cost.
 
 ## Run
 
