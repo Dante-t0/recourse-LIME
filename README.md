@@ -2,7 +2,7 @@
 
 This project evaluates whether standard LIME explanations identify actionable features, and whether the highest-ranked actionable features are a better set to change than a same-sized random set.
 
-The data are the UCI German Credit table (`credit-g` on OpenML). The classifiers are a gradient boosting model and a random forest, trained on the same one-hot encoding. LIME is fit to every original feature. Non-actionable features are removed only after the explanation is built. Recourse search then runs under one frozen actionability mask, one query budget, and one cost function. The mask treats age, personal status and sex, and foreign-worker status as immutable.
+The data are the [UCI Statlog German Credit table](https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data), loaded as [`credit-g` on OpenML](https://www.openml.org/d/31). The classifiers are a gradient boosting model and a random forest, trained on the same one-hot encoding. LIME is fit to every original feature. Non-actionable features are removed only after the explanation is built. Recourse search then runs under one frozen actionability mask, one query budget, and one cost function. The mask treats age, personal status and sex, and foreign-worker status as immutable.
 
 The pre-specified comparison is the success-rate difference at three actionable features. Cost is compared only for applicants both searches can flip. A prediction flip inside the mask is not real-world causal recourse, and a miss means only that this search budget failed.
 
